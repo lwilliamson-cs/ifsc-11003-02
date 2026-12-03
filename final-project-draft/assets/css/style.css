@@ -331,3 +331,262 @@ a:focus-visible {
   }
 
 }
+
+/* -------- Rovers Page -------- */
+
+#rover-introduction h2 {
+  color: #087E8B;
+  text-align: center;
+  font-size: 2rem;
+}
+
+#rover-introduction p {
+  font-size: 1.1rem;
+}
+
+/* -------- Rover Sections -------- */
+
+#curiosity,
+#perseverance {
+  background-color: #FFFFFF;
+  padding: 30px;
+  border-radius: 10px;
+  border-top: 5px solid #087E8B;
+}
+
+#curiosity h2,
+#perseverance h2 {
+  color: #087E8B;
+  text-align: center;
+  font-size: 2rem;
+}
+
+#curiosity figure,
+#perseverance figure {
+  width: 40%;
+  margin: 20px;
+}
+
+#curiosity figure {
+  float: left;
+}
+
+#perseverance figure {
+  float: right;
+}
+
+#curiosity img,
+#perseverance img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+#curiosity figcaption,
+#perseverance figcaption {
+  text-align: center;
+  font-size: 0.8rem;
+}
+
+#curiosity h3,
+#perseverance h3 {
+  color: #087E8B;
+}
+
+#curiosity a,
+#perseverance a {
+  color: #087E8B;
+  font-weight: bold;
+}
+
+#curiosity::after,
+#perseverance::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* -------- Rover Comparison Table -------- */
+
+#rover-comparison h2 {
+  text-align: center;
+  color: #087E8B;
+}
+
+#rover-comparison table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #FFFFFF;
+}
+
+#rover-comparison th,
+#rover-comparison td {
+  border: 1px solid #CCCCCC;
+  padding: 15px;
+  text-align: left;
+}
+
+#rover-comparison thead {
+  background-color: #101D35;
+  color: #FFFFFF;
+}
+
+#rover-comparison tbody tr:nth-child(even) {
+  background-color: #CDE9EF;
+}
+
+/* -------- Rovers Mobile Layout -------- */
+
+@media screen and (max-width: 600px) {
+
+  #curiosity figure,
+  #perseverance figure {
+    float: none;
+    width: 100%;
+    margin: 15px 0;
+  }
+
+  #curiosity,
+  #perseverance {
+    padding: 20px;
+  }
+
+  #rover-comparison th,
+  #rover-comparison td {
+    padding: 8px;
+    font-size: 0.8rem;
+  }
+}
+
+/* -------- Discoveries Page -------- */
+
+#discovery-introduction h2 {
+  color: #087E8B;
+  text-align: center;
+  font-size: 2rem;
+}
+
+#discovery-introduction p {
+  font-size: 1.1rem;
+}
+
+/* -------- Discovery Cards -------- */
+
+#discoveries h2 {
+  text-align: center;
+  color: #087E8B;
+  margin-bottom: 30px;
+}
+
+.discovery-grid {
+  display: flex;
+  gap: 20px;
+}
+
+.discovery {
+  flex: 1;
+  background-color: #FFFFFF;
+  padding: 20px;
+  border-radius: 10px;
+  border-top: 5px solid #087E8B;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.discovery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.discovery h3 {
+  color: #087E8B;
+}
+
+.discovery p {
+  font-size: 1rem;
+}
+
+/* -------- Oxygen Section -------- */
+
+#oxygen {
+  background-color: #101D35;
+  color: #FFFFFF;
+  padding: 40px 0;
+}
+
+#oxygen h2 {
+  text-align: center;
+  color: #CDE9EF;
+}
+
+#oxygen figure {
+  float: left;
+  width: 40%;
+  margin: 20px;
+}
+
+#oxygen img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+#oxygen figcaption {
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+#oxygen h3 {
+  color: #CDE9EF;
+}
+
+#oxygen .container::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* -------- Future Exploration -------- */
+
+#future {
+  background-color: #CDE9EF;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+#future h2 {
+  text-align: center;
+  color: #101D35;
+}
+
+#future a {
+  display: inline-block;
+  background-color: #087E8B;
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+#future a:hover {
+  background-color: #101D35;
+}
+
+/* -------- Discoveries Mobile Layout -------- */
+
+@media screen and (max-width: 600px) {
+
+  .discovery-grid {
+    flex-direction: column;
+  }
+
+  #oxygen figure {
+    float: none;
+    width: 100%;
+    margin: 15px 0;
+  }
+
+  #future {
+    padding: 20px;
+  }
+  
+}
